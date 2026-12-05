@@ -1,0 +1,9 @@
+pandas  
+KNeighborsClassifier
+matplotlib
+train_test_split
+joblib
+streamlit
+FastAPI
+uvicorn
+CORSMiddleware
